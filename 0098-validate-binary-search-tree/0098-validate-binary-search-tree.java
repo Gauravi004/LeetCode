@@ -13,6 +13,7 @@
  *     }
  * }
  */
+
 class Solution {
     public boolean Checkbst(TreeNode root, long minVal, long maxVal){
         if(root==null){
