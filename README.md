@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Gauravi004/LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Gauravi004/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0037-sudoku-solver](https://github.com/Gauravi004/LeetCode/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/Gauravi004/LeetCode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Gauravi004/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Gauravi004/LeetCode/tree/master/0128-longest-consecutive-sequence) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Gauravi004/LeetCode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Gauravi004/LeetCode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Gauravi004/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0037-sudoku-solver](https://github.com/Gauravi004/LeetCode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Gauravi004/LeetCode/tree/master/0039-combination-sum) |
 | [0048-rotate-image](https://github.com/Gauravi004/LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Gauravi004/LeetCode/tree/master/0049-group-anagrams) |
@@ -285,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Gauravi004/LeetCode/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Gauravi004/LeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Gauravi004/LeetCode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Gauravi004/LeetCode/tree/master/0073-set-matrix-zeroes) |
@@ -410,11 +413,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Gauravi004/LeetCode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Gauravi004/LeetCode/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/Gauravi004/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Gauravi004/LeetCode/tree/master/0078-subsets) |
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Gauravi004/LeetCode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/Gauravi004/LeetCode/tree/master/0051-n-queens) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Gauravi004/LeetCode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
